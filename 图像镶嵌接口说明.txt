@@ -1,0 +1,11 @@
+mosaic_with_footprint 函数
+核心思想：将输入文件夹中的多张影像重投影到统一坐标系后，按有效区域（footprint）拼接成一幅大图。
+
+参数：
+参数名	     	类型		说明
+input_folder	Path		包含输入 .tif 影像的文件夹路径。
+output_tif		Path		输出拼接结果的 GeoTIFF 文件路径。
+target_crs		str		目标坐标系（如 "EPSG:4326"）。
+nodata		int (默认值: 0)	输出影像的无效值（NoData 值）。
+
+返回值：无显式返回值，但会在指定路径生成输出文件 output_tif。
